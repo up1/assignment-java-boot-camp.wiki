@@ -1,0 +1,35 @@
+## คำอธิบาย
+ออกแบบ RESTful API ของระบบงานตาม UI ที่กำหนดให้คือ
+* [Shopping flow](https://github.com/up1/course_microservices-3-days/blob/master/slide/01-DESIGN-MICROSERVICE-WORKSHOP.pdf)
+
+## สิ่งที่ต้องทำประกอบไปด้วย
+* สรุป Flow ที่จะทำการออกแบบจำนวน 1 flow ตั้งแต่หน้าแรกจนหน้าสุดท้าย
+* ทำการออกแบบ RESTful API ที่ต้องใช้งานจาก flow ที่ออกแบบ
+* ทำการพัฒนาและทดสอบ RESTful API ด้วย Spring Boot
+
+## การให้คะแนน
+* ทำงานถูกต้องตาม flow ที่ออกแบบ โดยสามารถ run ได้ 
+
+ตัวอย่างการ run เพื่อ
+```
+$mvnw spring-boot:run
+
+หรือ
+$mvnw package
+$java -jar target/xxxx.java
+
+```
+
+* ทดสอบแบบอัตโนมัติในส่วนต่าง ๆ ผ่าน เช่น
+  * Controller testing
+  * Service testing 
+  * Repository testing
+  * Gateway testing
+
+ตัวอย่างการ test 
+```
+$mvnw clean test
+```
+
+* รูปแบบของ commit message ที่ดี และการเปลี่ยนแปลงในแต่ละ commit ยกตัวอย่างเช่น [Commit conventional](https://www.conventionalcommits.org/en/v1.0.0/)
+
