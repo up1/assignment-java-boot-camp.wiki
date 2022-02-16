@@ -5,6 +5,15 @@
 ## สิ่งที่ต้องทำประกอบไปด้วย
 * สรุป Flow ที่จะทำการออกแบบจำนวน 1 flow ตั้งแต่หน้าแรกจนหน้าสุดท้าย
 * ทำการออกแบบ RESTful API ที่ต้องใช้งานจาก flow ที่ออกแบบ
+
+### Sample APIs
+
+| Method | Url | Description | Sample Valid Request Body | Sample Valid Response Body | 
+| ------ | --- | ---------- | --------------------------- | --------------------------- |
+| Get   | /api/auth/signup | Sign up | [JSON](#signup) | [JSON](#signup)
+| POST   | /api/auth/signin | Log in | [JSON](#signin) | [JSON](#signin)
+
+
 * ทำการพัฒนาและทดสอบ RESTful API ด้วย Spring Boot
 
 ## การให้คะแนน
