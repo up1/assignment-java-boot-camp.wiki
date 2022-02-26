@@ -6,6 +6,16 @@
 * สรุป Flow ที่จะทำการออกแบบจำนวน 1 flow ตั้งแต่หน้าแรกจนหน้าสุดท้าย
 * ทำการออกแบบ RESTful API ที่ต้องใช้งานจาก flow ที่ออกแบบ
 
+## หัวข้อที่ใช้ในการตรวจให้คะแนนประกอบไปด้วย (เต็ม 100)
++ Readme and detail of work (10)	
++ planning and tasks(10)	
++ commit message (10)	
++ mvnw clean package (10)	
++ code or test coverage (10)	
++ project structure (20)	
++ source code (20)	
++ working software (10)
+
 ### Sample APIs
 
 | Method | Url | Description | Sample Valid Request Body | Sample Valid Response Body | 
@@ -41,4 +51,7 @@ $mvnw clean test
 ```
 
 * รูปแบบของ commit message ที่ดี และการเปลี่ยนแปลงในแต่ละ commit ยกตัวอย่างเช่น [Commit conventional](https://www.conventionalcommits.org/en/v1.0.0/)
+
+
+
 
