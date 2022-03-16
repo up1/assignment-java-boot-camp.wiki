@@ -7,5 +7,7 @@
 
 
 ### Domain-Driven Design workshop
-+ Working with event
++ Problem space and Solution space
++ Boundary context
++ Working with event storming
 
